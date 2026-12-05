@@ -1,16 +1,14 @@
-bdnews24
 daily-sun
 dailyasianage
 dawn
 dhakatribune
 en
-middleeastmonitor
 newagebd
 observerbd
+scmp
 tbsnews
 thedailystar
 thefinancialexpress
-theguardian
 thehindu
 tob
 today
