@@ -1,16 +1,11 @@
-bdnews24
+chathamhouse
 daily-sun
 dailyasianage
-dawn
 dhakatribune
 en
-middleeasteye
-newagebd
 observerbd
 tbsnews
 thedailystar
 thefinancialexpress
-thehindu
-time
 tob
 today
