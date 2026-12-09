@@ -1,8 +1,10 @@
-chathamhouse
 daily-sun
 dailyasianage
+dawn
 dhakatribune
 en
+ipsnews
+newagebd
 observerbd
 tbsnews
 thedailystar
