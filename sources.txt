@@ -1,10 +1,15 @@
-bdnews24
+asiatimes
+chathamhouse
 daily-sun
 dailyasianage
+dawn
 dhakatribune
-middleeasteye
+en
+middleeastmonitor
 newagebd
 observerbd
+tbsnews
 thedailystar
 thefinancialexpress
+tob
 today
