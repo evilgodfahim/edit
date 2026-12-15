@@ -1,13 +1,11 @@
-bdnews24
+bangladeshpost
 daily-sun
 dailyasianage
-dawn
 dhakatribune
 en
 newagebd
-observerbd
+tbsnews
 thedailystar
-thefinancialexpress
 thehindu
 tob
 today
