@@ -1,11 +1,16 @@
-bangladeshpost
+aljazeera
+asiatimes
 daily-sun
 dailyasianage
 dhakatribune
 en
+meduza
 newagebd
+observerbd
 tbsnews
 thedailystar
+thefinancialexpress
+theguardian
 thehindu
 tob
 today
