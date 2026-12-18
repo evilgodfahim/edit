@@ -1,8 +1,7 @@
-bdnews24
 daily-sun
 dailyasianage
-dawn
-globalpolicyjournal
+en
+newagebd
 observerbd
 tbsnews
 thedailystar
