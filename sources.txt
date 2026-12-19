@@ -1,6 +1,11 @@
+archive
+bbc
+bdnews24
 daily-sun
 dailyasianage
+dawn
 en
+ipsnews
 newagebd
 observerbd
 tbsnews
