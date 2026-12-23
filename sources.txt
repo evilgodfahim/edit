@@ -1,10 +1,11 @@
-aljazeera
+bdnews24
 daily-sun
 dailyasianage
 dawn
 en
-tbsnews
 thedailystar
 thefinancialexpress
+thehindu
+themoscowtimes
 tob
 today
