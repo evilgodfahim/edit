@@ -1,9 +1,8 @@
 asiatimes
 bdnews24
 daily-sun
-dailyasianage
-dawn
 en
+middleeasteye
 tbsnews
 thedailystar
 thefinancialexpress
