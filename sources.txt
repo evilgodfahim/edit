@@ -1,8 +1,8 @@
-asiatimes
-bdnews24
+aljazeera
 daily-sun
+dailyasianage
+dawn
 en
-middleeasteye
 tbsnews
 thedailystar
 thefinancialexpress
