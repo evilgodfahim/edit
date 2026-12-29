@@ -1,6 +1,5 @@
 daily-sun
-dawn
-en
+dailyasianage
 tbsnews
 thedailystar
 thefinancialexpress
