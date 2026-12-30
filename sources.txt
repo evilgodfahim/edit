@@ -1,5 +1,12 @@
+aljazeera
+archive
+asiatimes
+bbc
 daily-sun
 dailyasianage
+dawn
+en
+southasiamonitor
 tbsnews
 thedailystar
 thefinancialexpress
