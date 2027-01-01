@@ -1,14 +1,10 @@
-asiatimes
-bdnews24
 daily-sun
 dailyasianage
 dawn
-en
-sputnikglobe
+indianexpress
 tbsnews
 thedailystar
 thefinancialexpress
-theguardian
 thehindu
 tob
 today
