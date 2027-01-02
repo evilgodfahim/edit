@@ -1,7 +1,8 @@
 daily-sun
 dailyasianage
 dawn
-indianexpress
+en
+middleeastmonitor
 tbsnews
 thedailystar
 thefinancialexpress
